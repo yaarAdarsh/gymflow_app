@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next"
 import "./globals.css";
 import type { ReactNode } from "react";
 export const metadata = {
@@ -7,6 +8,7 @@ export const metadata = {
 export default function Layout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
+      <Analytics />
       <body>
         <div id="gymflow-content">{children}</div>
       </body>
